@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object Fit and Object Cover</title>
+    <style>
+        .container{
+            width: 400px;
+            height: 350px;
+            background-color: rgb(163, 216, 218);
+            border: 2px solid black;
+        }
+
+        img{
+             width: 400px;
+            height: 350px;
+
+            /* By default property of object-fit is "fill"   */
+            /* object-fit: fill; */
+
+            /* object-fit: cover; it will only cover the img height and width. Not container  */
+            /* object-fit: cover; */
+
+            /* but when we want that we see the actual img with its full aspect ratio so we use this "object-fit: contain" property. ; */
+            object-fit: contain;
+
+            /* also when we want that, we must see these 2 sides of that image so we use this property. object-position: left right;  */
+            /* object-position: left right; */
+            object-position: 20px 45px;
+
+            /* object-fit: scale-down; */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="https://media-cdn.tripadvisor.com/media/photo-s/1c/37/2b/43/hotel-indigo-dubai-downtown.jpg" alt="">
+    </div>
+</body>
+</html>
